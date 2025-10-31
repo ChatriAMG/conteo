@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            /*
+            function convertMiliseg (dias, horas, minutos, segundos) {
+                return (((dias * 24 + horas) * 60  + minutos) * 60 + segundos) * 1000;
+            }
+
+            const dias = prompt("Dias:");
+            const horas = prompt("horas");
+            const minutos = prompt("minutos:");
+            const segundos = prompt("segundos:");
+
+            const resultado = convertMiliseg(
+                parseInt(dias),
+                parseInt(horas),
+                parseInt(minutos),
+
+                parseInt(segundos),
+            )
+
+            console.log(`resultado: $(resultado) milisegundos`);
+            ``
+            
+*/
+
+/*
+
+
+function sumaAsincrona (a, b, segundos) {
+   console.log("cargando");
+    return new Promise(
+      resolve => {
+        setTimeout(() => {
+            resolve(a + b);
+        }, segundos * 1000);
+      }
+      
+    );
+}
+
+let puntos = "";
+const intervalo = setInterval(() => {
+   if (puntos.length >= 3) {
+    puntos = "";
+   } else {
+    puntos += ".";
+   }
+   console.clear();
+   console.log(`\rCargando ${puntos}`);
+}, 1000);
+
+sumaAsincrona(123, 14, 13).then(resultado =>{
+    clearInterval(intervalo);
+    console.clear();
+  console.log(`resultado: ${resultado}`);
+});
+
+*/
+
+const proxBisiestos = (desde) => {
+  let res = [], año = desde + 1;
+  while(res.length < 30)
+}
+
+
+        </script>
+    </body>
+</html>
